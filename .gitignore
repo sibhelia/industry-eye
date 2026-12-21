@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environment
+.venv/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+
+# Secrets: real camera addresses and passwords live here, never in git
+.env
+
+# Model weights (large, downloaded at runtime)
+*.pt
+*.pth
+*.onnx
+
+# Videos and recorded violation frames (may contain people: privacy)
+data/
+recordings/
+*.mp4
+*.avi
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
