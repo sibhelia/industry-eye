@@ -4,7 +4,9 @@ version = "0.1.0"
 description = "AI-powered workplace safety monitoring from existing factory cameras."
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "opencv-python>=5.1.0.95",
+]
 
 [build-system]
 requires = ["hatchling"]

@@ -31,3 +31,6 @@ recordings/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Personal learning notes (local only)
+notlar/
